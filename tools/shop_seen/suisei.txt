@@ -126,6 +126,7 @@ hololivefriendswithu_hoshimachisuisei
 hololivefriendswithu_hoshimachisuisei_everydayoutfit
 hololivegen0_an7th
 hololivegen0_anniversary_2025
+hololivegen0_anniversary_2026
 hololivemagazine_spotlight_vol5
 hololiveproduction_an7th
 hololiveproduction_anniversary_8th
@@ -210,4 +211,5 @@ stellar-into-the-galaxy
 suisei_kanahei
 suisei_kanahei_plushie
 superidol_cometchan
+talentlogo_acryliccharm
 tokyotower_vol1
